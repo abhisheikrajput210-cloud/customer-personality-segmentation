@@ -6,7 +6,7 @@ An end-to-end **unsupervised machine learning** project and interactive **Stream
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-K--Means%20%7C%20PCA-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 
-> **🚀 Live Interactive Dashboard:** [Launch Streamlit App](https://customer--personality--segmentation.streamlit.app/)  
+> **🚀 Live Interactive Dashboard:** [Launch](https://customer--personality--segmentation.streamlit.app/)  
 > **📊 Full Analysis Report:** `outputs/reports/customer_personality_segementation.html`
 
 ---
