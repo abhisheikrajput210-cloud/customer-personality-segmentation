@@ -2,7 +2,7 @@
 
 An end-to-end **unsupervised machine learning** project and interactive **Streamlit** web application that segments marketing campaign customers into actionable personas using **PCA** and **K-Means Clustering**.
 
-[![Live Demo](https://img.shields.io/badge/Live%20App-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](<YOUR-STREAMLIT-APP-URL>)
+[![Live Demo](https://img.shields.io/badge/Live%20App-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](<https://customer--personality--segmentation.streamlit.app/>)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-K--Means%20%7C%20PCA-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 
